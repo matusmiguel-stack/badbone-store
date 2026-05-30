@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "slug": "collar-negro-tachas",
+    "nombre": "Collar Tachado Clásico",
+    "descripcion": "Collar de cuero vegano con tachas metálicas. Ajustable, resistente y con mucha actitud.",
+    "precio": 4500,
+    "categoria": "collares",
+    "stock": 15,
+    "imagenes": ["/placeholder-product.jpg"],
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "destacado": true
+  },
+  {
+    "id": "2",
+    "slug": "pechera-harness-punk",
+    "nombre": "Pechera Punk Harness",
+    "descripcion": "Pechera estilo arnés con herrajes metálicos y acabado matte. Cómoda para el perro, icónica para la foto.",
+    "precio": 7800,
+    "categoria": "pecheras",
+    "stock": 8,
+    "imagenes": ["/placeholder-product.jpg"],
+    "tallas": ["XS", "S", "M", "L"],
+    "destacado": true
+  },
+  {
+    "id": "3",
+    "slug": "bandana-skull",
+    "nombre": "Bandana Skull",
+    "descripcion": "Bandana de algodón estampada con calaveras. Talle único, ajustable.",
+    "precio": 1800,
+    "categoria": "accesorios",
+    "stock": 30,
+    "imagenes": ["/placeholder-product.jpg"],
+    "tallas": ["Único"],
+    "destacado": false
+  },
+  {
+    "id": "4",
+    "slug": "correa-cadena",
+    "nombre": "Correa Cadena",
+    "descripcion": "Correa estilo cadena de acero inoxidable con mango de cuero. Para el perro más badass.",
+    "precio": 5200,
+    "categoria": "correas",
+    "stock": 12,
+    "imagenes": ["/placeholder-product.jpg"],
+    "tallas": ["Único"],
+    "destacado": true
+  },
+  {
+    "id": "5",
+    "slug": "collar-spike-dorado",
+    "nombre": "Collar Spike Dorado",
+    "descripcion": "Collar negro con puas doradas. El contraste perfecto entre dark y premium.",
+    "precio": 5500,
+    "categoria": "collares",
+    "stock": 10,
+    "imagenes": ["/placeholder-product.jpg"],
+    "tallas": ["XS", "S", "M", "L", "XL"],
+    "destacado": false
+  },
+  {
+    "id": "6",
+    "slug": "tag-id-personalizado",
+    "nombre": "Tag ID Personalizado",
+    "descripcion": "Chapa identificatoria grabada a mano. Forma de hueso, acabado negro mate.",
+    "precio": 2200,
+    "categoria": "accesorios",
+    "stock": 50,
+    "imagenes": ["/placeholder-product.jpg"],
+    "tallas": ["Único"],
+    "destacado": false
+  }
+]
